@@ -1,0 +1,18 @@
+npm_xyz: "049"
+syslog_server: 192.168.49.1
+
+guardian:
+  poll_interval: 15
+  max_heal_attempts: 3
+
+router_policy:
+  loopback:
+    name: Loopback49
+    ip: 10.49.49.1
+    mask: 255.255.255.255
+    description: PROTECTED_BY_GUARDIAN_049
+
+switch_policy:
+  critical_vlan:
+    id: 549
+    name: GUARDIAN_049
