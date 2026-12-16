@@ -1,0 +1,28 @@
+all:
+  vars:
+    ansible_network_os: cisco.ios.ios
+    ansible_connection: ansible.netcommon.network_cli
+    ansible_user: naurah
+    ansible_password: python
+    ansible_become: true
+    ansible_become_method: enable
+    ansible_become_password: python
+  children:
+    routers:
+      hosts:
+        R1-049:
+          ansible_host: 192.168.49.8
+    switches:
+      hosts:
+        CORE-049:
+          ansible_host: 192.168.49.7
+        S1-049:
+          ansible_host: 192.168.49.2
+        S2-049:
+          ansible_host: 192.168.49.3
+        S3-049:
+          ansible_host: 192.168.49.4
+        S4-049:
+          ansible_host: 192.168.49.5
+        S5-049:
+          ansible_host: 192.168.49.6
